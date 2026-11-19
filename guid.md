@@ -22,12 +22,12 @@ and the long-term management and reuse of metadata.
 
 To pass this test there needs to be:
 
-1. Valid and working GUID (URL) of the metadata record
+1. Valid and working GUID (URL) of the metadata record, e.g. the URL of the metadata record in a data catalogue
 
 It would also be good to meet the following criterion to pass other CESSDA FAIR tests even if it is not mandatory for
 passing this test:
 
-1. Valid and working GUID (URL) of metadata record in an OAI-PMH endpoint
+1. Valid and working GUID (URL) of metadata record in an OAI-PMH endpoint, with the record identifier included in the URL
 
 ## How
 

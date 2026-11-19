@@ -26,9 +26,9 @@ point to ensure that users can locate and access the associated data.
 
 To pass this test there needs to be:
 
-1. Working namespace schema location (attribute xsi:schemalocation) web address for DDI version 2.5 or 2.6
+1. Working namespace schema location (attribute xsi:schemaLocation) web address for DDI version 2.5 or 2.6
    depending on the used namespace
-1. Working web address pointing to (SPs) study description page
+1. Working web address pointing to a study description page
 
 ## How
 
@@ -66,7 +66,7 @@ Link to the original metadata access point (study description page):
 
 ### XPaths for DDI Codebook 2.5 and 2.6
 
-XPath of the xsi:schemalocation attribute:
+XPath of the xsi:schemaLocation attribute:
 
 ```xpath
 /codeBook/@xsi:schemaLocation
@@ -80,7 +80,7 @@ XPath of the holdings element:
 
 ## More information
 
-More information on the use of XML namespaces and xsi:schemalocation attribute is available in the W3C Recommendations:
+More information on the use of XML namespaces and xsi:schemaLocation attribute is available in the W3C Recommendations:
 
 - [Namespaces in XML 1.0 Third Edition](https://www.w3.org/TR/xml-names/)
 - [XML Schema Part 1: Structures Second Edition](https://www.w3.org/TR/xmlschema-1/#xsi_schemaLocation)

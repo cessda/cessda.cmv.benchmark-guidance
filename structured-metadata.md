@@ -47,11 +47,9 @@ xsi:schemaLocation="ddi:codebook:2_6 http://www.ddialliance.org/Specification/DD
 
 ### XPath for DDI Codebook 2.5 and 2.6
 
-XPath of the xmlns attribute:
-
-```xpath
-/codeBook/@xmlns
-```
+Put the namespace declaration, xmlns, on the codeBook root element. Although it looks like an ordinary attribute in XML,
+it is handled separately as a namespace declaration. Therefore, there is no XPath such as codeBook/@xmlns because
+@ selects ordinary attributes, not namespace declarations.
 
 ## More information
 
