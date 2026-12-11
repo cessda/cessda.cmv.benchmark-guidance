@@ -12,4 +12,5 @@ The indentation is intended to indicate major sections, subsections and sub-subs
 ```none
 (000) CESSDA FAIR Benchmark Guidance (index.md)
   (010) How to pass Persistent Identifier Schema Validation (pid.md)
+  (080) How to pass Formal Knowledge Representation Language Validation (formal-kr-language.md)
 ```
