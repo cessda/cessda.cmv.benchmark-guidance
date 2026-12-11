@@ -12,4 +12,8 @@ The indentation is intended to indicate major sections, subsections and sub-subs
 ```none
 (000) CESSDA FAIR Benchmark Guidance (index.md)
   (010) How to pass Persistent Identifier Schema Validation (pid.md)
+  (130) How to pass DDI Mode of Collection Vocabulary Validation (ddi-collection-mode.md)
+  (140) How to pass DDI Analysis Unit Vocabulary Validation (ddi-analysis-unit.md)
+  (150) How to pass DDI Time Method Vocabulary Validation (ddi-time-method.md)
+  (160) How to pass DDI Sampling Procedure Vocabulary Validation (ddi-sampleproc.md)
 ```
