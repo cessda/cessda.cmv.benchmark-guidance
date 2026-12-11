@@ -13,5 +13,5 @@ The indentation is intended to indicate major sections, subsections and sub-subs
 (000) CESSDA FAIR Benchmark Guidance (index.md)
   (010) How to pass Persistent Identifier Schema Validation (pid.md)
   (070) How to pass Access Rights Validation (access-rights.md)
-  (080) How to pass Metadata Contains FAIR Vocabularies Validation (fair-vocabulary.md)
+  (090) How to pass Metadata Contains FAIR Vocabularies Validation (fair-vocabulary.md)
 ```

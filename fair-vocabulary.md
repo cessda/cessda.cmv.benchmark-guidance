@@ -3,7 +3,7 @@ title: How to pass Metadata Contains FAIR Vocabularies Validation (I2, fair-voca
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 080
+nav_order: 090
 ---
 
 # {{ page.title }}
