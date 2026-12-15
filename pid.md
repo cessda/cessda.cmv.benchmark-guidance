@@ -3,7 +3,7 @@ title: How to pass Persistent Identifier Schema Validation (F1, pid)
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 010
+nav_order: 10
 ---
 
 # {{ page.title }}

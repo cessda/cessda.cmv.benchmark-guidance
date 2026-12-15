@@ -3,7 +3,7 @@ title: How to pass Grounded Metadata Validation (F2, grounded-metadata)
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 040
+nav_order: 40
 ---
 
 # {{ page.title }}

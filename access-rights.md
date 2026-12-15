@@ -3,7 +3,7 @@ title: How to pass Access Rights Validation (A1, access-rights)
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 070
+nav_order: 60
 ---
 
 # {{ page.title }}

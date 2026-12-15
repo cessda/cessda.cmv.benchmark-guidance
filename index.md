@@ -2,7 +2,7 @@
 title: CESSDA FAIR Benchmark Guidance
 layout: home
 has_children: true
-nav_order: 000
+nav_order: 0
 ---
 
 # {{ page.title }}

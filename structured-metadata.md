@@ -3,7 +3,7 @@ title: How to pass Structured Metadata Validation (F2, structured-metadata)
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 030
+nav_order: 30
 ---
 
 # {{ page.title }}

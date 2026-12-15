@@ -3,7 +3,7 @@ title: How to pass Searchable Metadata Validation (F4, searchable)
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 050
+nav_order: 50
 ---
 
 # {{ page.title }}

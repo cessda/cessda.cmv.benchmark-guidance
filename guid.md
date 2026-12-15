@@ -3,7 +3,7 @@ title: How to pass Globally Unique Identifier Validation (F1, guid)
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 020
+nav_order: 20
 ---
 
 # {{ page.title }}
