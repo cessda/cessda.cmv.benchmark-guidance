@@ -3,7 +3,7 @@ title: How to pass DDI Analysis Unit Vocabulary Validation (R1, ddi-analysis-uni
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 140
+nav_order: 130
 ---
 
 # {{ page.title }}

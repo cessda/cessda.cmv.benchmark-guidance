@@ -3,7 +3,7 @@ title: How to pass DDI Time Method Vocabulary Validation (R1, ddi-time-method)
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 150
+nav_order: 140
 ---
 
 # {{ page.title }}

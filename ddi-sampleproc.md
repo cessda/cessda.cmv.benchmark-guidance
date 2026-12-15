@@ -3,7 +3,7 @@ title: How to pass DDI Sampling Procedure Vocabulary Validation (R1, ddi-samplep
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 160
+nav_order: 150
 ---
 
 # {{ page.title }}
