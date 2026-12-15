@@ -52,6 +52,7 @@ exclude:
  - CONTRIBUTING.md
  - CHANGELOG.md
  - document-navigation-structure.md
+ - copy.md
  - vendor/bundle/
  - vendor/cache/
  - vendor/gems/

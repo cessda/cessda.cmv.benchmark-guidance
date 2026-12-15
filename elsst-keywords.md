@@ -3,7 +3,7 @@ title: How to pass ELSST Keywords Validation (R1, elsst-keywords)
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 110
+nav_order: 100
 ---
 
 # {{ page.title }}

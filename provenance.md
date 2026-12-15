@@ -3,7 +3,7 @@ title: How to pass CESSDA Provenance Information Validation (R1, provenance)
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 100
+nav_order: 90
 ---
 
 # {{ page.title }}
