@@ -17,5 +17,6 @@ The indentation is intended to indicate major sections, subsections and sub-subs
   (040) How to pass Grounded Metadata Validation (grounded-metadata.md)
   (050) How to pass Searchable Metadata Validation (searchable.md)
   (070) How to pass Access Rights Validation (access-rights.md)
+  (080) How to pass Formal Knowledge Representation Language Validation (formal-kr-language.md)
   (090) How to pass Metadata Contains FAIR Vocabularies Validation (fair-vocabulary.md)
 ```
