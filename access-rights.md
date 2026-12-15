@@ -22,7 +22,8 @@ and support more accurate discovery and filtering.
 
 To pass this test there needs to be:
 
-1. In DDI Codebook 2.5, one `conditions` element, or in DDI Codebook 2.6, one `typeOfAccess` (`dataAccs/typeOfAccess`) element
+1. In DDI Codebook 2.5, at least one `conditions` element, or in DDI Codebook 2.6, at least one `typeOfAccess`
+   (`dataAccs/typeOfAccess`) element
 1. The `conditions` or `typeOfAccess` element must include "open" or "restricted" as a substring,
    for example "open access" or "restricted access"
 
