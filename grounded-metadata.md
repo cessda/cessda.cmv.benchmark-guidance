@@ -40,7 +40,7 @@ Namespace schema location:
 
 ```xml
 <codeBook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="ddi:codebook:2_5"  version="2.5"
-xsi:schemaLocation="ddi:codebook:2_5 http://www.ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd" xml:lang="fi">
+xsi:schemaLocation="ddi:codebook:2_5 https://ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd" xml:lang="fi">
 ```
 
 Link to the original metadata access point (study description page):
@@ -55,7 +55,7 @@ Namespace schema location:
 
 ```xml
 <codeBook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="ddi:codebook:2_6"  version="2.6"
-xsi:schemaLocation="ddi:codebook:2_6 http://www.ddialliance.org/Specification/DDI-Codebook/2.6/XMLSchema/codebook.xsd" xml:lang="fi">
+xsi:schemaLocation="ddi:codebook:2_6 https://ddialliance.org/Specification/DDI-Codebook/2.6/XMLSchema/codebook.xsd" xml:lang="fi">
 ```
 
 Link to the original metadata access point (study description page):

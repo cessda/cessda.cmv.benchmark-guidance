@@ -35,21 +35,21 @@ The XML snippets below are provided separately for DDI Codebook 2.5 and 2.6. The
 
 ```xml
 <codeBook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="ddi:codebook:2_5"  version="2.5"
-xsi:schemaLocation="ddi:codebook:2_5 http://www.ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd" xml:lang="fi">
+xsi:schemaLocation="ddi:codebook:2_5 https://ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd" xml:lang="fi">
 ```
 
 ### XML example for DDI Codebook 2.6
 
 ```xml
 <codeBook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="ddi:codebook:2_6"  version="2.6"
-xsi:schemaLocation="ddi:codebook:2_6 http://www.ddialliance.org/Specification/DDI-Codebook/2.6/XMLSchema/codebook.xsd" xml:lang="fi">
+xsi:schemaLocation="ddi:codebook:2_6 https://ddialliance.org/Specification/DDI-Codebook/2.6/XMLSchema/codebook.xsd" xml:lang="fi">
 ```
 
-### XPath for DDI Codebook 2.5 and 2.6
+### Namespace declaration for DDI Codebook 2.5 and 2.6
 
-Put the namespace declaration, xmlns, on the codeBook root element. Although it looks like an ordinary attribute in XML,
-it is handled separately as a namespace declaration. Therefore, there is no XPath such as codeBook/@xmlns because
-@ selects ordinary attributes, not namespace declarations.
+Put the namespace declaration, `xmlns`, on the `codeBook` root element. Although it looks like an ordinary attribute in XML,
+it is handled separately as a namespace declaration. Therefore, there is no XPath such as `codeBook/@xmlns` because
+`@` selects ordinary attributes, not namespace declarations.
 
 ## More information
 
