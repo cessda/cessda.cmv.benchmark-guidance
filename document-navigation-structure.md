@@ -22,4 +22,8 @@ The indentation is intended to indicate major sections, subsections and sub-subs
   (090) How to pass CESSDA Provenance Information Validation (provenance.md)
   (100) How to pass ELSST Keywords Validation (elsst-keywords.md)
   (110) How to pass CESSDA Topic Classification Validation (topic-class.md)
+  (120) How to pass DDI Mode of Collection Vocabulary Validation (ddi-collection-mode.md)
+  (130) How to pass DDI Analysis Unit Vocabulary Validation (ddi-analysis-unit.md)
+  (140) How to pass DDI Time Method Vocabulary Validation (ddi-time-method.md)
+  (150) How to pass DDI Sampling Procedure Vocabulary Validation (ddi-sampleproc.md)
 ```
