@@ -45,7 +45,7 @@ The XML snippets and XPaths below are provided separately for DDI Codebook 2.5 a
 ```xml
 <collMode xml:lang="de">Selbstverfasste Schriften und/oder Tagebücher: Webbasiert
   <concept vocab="DDI Mode of Collection"
-    vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/ModeOfCollection/5.0.1?languageVersion=de-5.0.1">SelfAdministeredWritingsAndDiaries.WebBased</concept>
+    vocabURI="https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:ModeOfCollection:5.0.1">SelfAdministeredWritingsAndDiaries.WebBased</concept>
 </collMode>
 ```
 
@@ -54,7 +54,7 @@ The XML snippets and XPaths below are provided separately for DDI Codebook 2.5 a
 ```xml
 <collMode>
   <concept xml:lang="de" vocab="DDI Mode of Collection"
-    vocabURI="https://vocabularies.cessda.eu/v2/vocabularies/ModeOfCollection/5.0.1?languageVersion=de-5.0.1"
+    vocabURI="https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:ModeOfCollection:5.0.1"
     vocabInstanceCodeTerm="SelfAdministeredWritingsAndDiaries.WebBased">Selbstverfasste Schriften und/oder Tagebücher: Webbasiert</concept>
 </collMode>
 ```
