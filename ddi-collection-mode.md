@@ -3,7 +3,7 @@ title: How to pass DDI Mode of Collection Vocabulary Validation (R1, ddi-collect
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 120
+nav_order: 130
 ---
 
 # {{ page.title }}
