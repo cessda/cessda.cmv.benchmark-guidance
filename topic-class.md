@@ -3,7 +3,7 @@ title: How to pass CESSDA Topic Classification Validation (R1, topic-class)
 parent: CESSDA FAIR Benchmark Guidance
 has_children: false
 is_hidden: false
-nav_order: 110
+nav_order: 120
 ---
 
 # {{ page.title }}
